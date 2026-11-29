@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e">
+    <diagram id="wjCwjon9S1CfKaJ9UW91" name="Page-1">
+        <mxGraphModel dx="1612" dy="1040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="jbMGjw05u57HFKPI2bck-1" parent="1" style="whiteSpace=wrap;html=1;" value="H Bridge --&amp;gt; PWM&amp;nbsp;&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="90" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-2" parent="1" style="whiteSpace=wrap;html=1;" value="Pull up resistors&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="230" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-3" parent="1" style="whiteSpace=wrap;html=1;" value="MOST IMPORTANT: Common Ground&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="100" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-4" parent="1" style="whiteSpace=wrap;html=1;" value="STM32&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="700" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Photo&lt;div&gt;transistors&amp;nbsp;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="80" x="610" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-10" parent="1" style="whiteSpace=wrap;html=1;" value="Motor Driver" vertex="1">
+                    <mxGeometry height="60" width="120" x="520" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-12" parent="1" style="whiteSpace=wrap;html=1;" value="IC Chip - Motor Driver (Back Wheel)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="840" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-13" parent="1" style="whiteSpace=wrap;html=1;" value="2 Servos (5V not 7.4V)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="900" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-14" parent="1" style="whiteSpace=wrap;html=1;" value="Common Ground&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="420" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-15" parent="1" style="whiteSpace=wrap;html=1;" value="BATT_IN ( 7.4V)&amp;nbsp;" vertex="1">
+                    <mxGeometry height="60" width="120" x="420" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="jbMGjw05u57HFKPI2bck-16" parent="1" style="whiteSpace=wrap;html=1;" value="5V (Motor Driver output)" vertex="1">
+                    <mxGeometry height="60" width="120" x="660" y="130" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
